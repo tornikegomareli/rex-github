@@ -1,0 +1,12 @@
+id = "tornikegomareli.rex-github"
+name = "rex-github"
+version = "0.1.0"
+description = "The pull requests and issues of the focused pane's repository, with the agent that works on each: send reviews, failing checks and issues to agents, let an agent review, merge, and clean up."
+homepage = "https://github.com/tornikegomareli/rex-github"
+license = "MIT"
+rex_api = 24
+
+config = "rex/config.lua"
+
+[[build]]
+run = ["go", "build", "-o", "bin/rexgithub", "./cmd/rexgithub"]
